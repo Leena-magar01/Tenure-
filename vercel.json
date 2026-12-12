@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/tenure.html" },
+    { "source": "/favicon.ico", "destination": "/assets/gdg-logo-dark.png" }
+  ]
+}
